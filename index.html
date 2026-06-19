@@ -1,0 +1,1629 @@
+<!DOCTYPE html>
+<html lang="en-US">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+        <title>MoviesUS</title>
+        <meta name="robots" content="noindex, nofollow">
+        <link rel="preconnect" href="//fonts.googleapis.com" crossorigin>
+        <link rel="preconnect" href="//fonts.gstatic.com" crossorigin>
+        <style id="wp-img-auto-sizes-contain-inline-css">
+            img:is([sizes=auto i],[sizes^="auto," i]) {
+                contain-intrinsic-size: 3000px 1500px
+            }
+        </style>
+        <link rel="stylesheet" id="style-css" href="https://ghostplayer.store/wp-content/themes/fmovie/style.css?ver=1766252232" media="all">
+        <link rel="icon" href="/img/icon.png" sizes="32x32">
+        <link rel="icon" href="/img/icon.png" sizes="192x192">
+        <link rel="apple-touch-icon" href="/img/icon.png">
+        <meta name="msapplication-TileImage" content="/img/icon.png">
+        <style>
+            :root {
+                --primary: rgba(0, 172, 193, 0.5) !important;
+                --secondary: #0f0f0f;
+                --nero: #181818
+            }
+        </style>
+        <style id="wp-custom-css">
+            .suggestions {
+                display: none!important
+            }
+        </style>
+        <style id="global-styles-inline-css">
+            :root {
+                --wp--preset--aspect-ratio--square: 1;
+                --wp--preset--aspect-ratio--4-3: 4/3;
+                --wp--preset--aspect-ratio--3-4: 3/4;
+                --wp--preset--aspect-ratio--3-2: 3/2;
+                --wp--preset--aspect-ratio--2-3: 2/3;
+                --wp--preset--aspect-ratio--16-9: 16/9;
+                --wp--preset--aspect-ratio--9-16: 9/16;
+                --wp--preset--color--black: #000000;
+                --wp--preset--color--cyan-bluish-gray: #abb8c3;
+                --wp--preset--color--white: #ffffff;
+                --wp--preset--color--pale-pink: #f78da7;
+                --wp--preset--color--vivid-red: #cf2e2e;
+                --wp--preset--color--luminous-vivid-orange: #ff6900;
+                --wp--preset--color--luminous-vivid-amber: #fcb900;
+                --wp--preset--color--light-green-cyan: #7bdcb5;
+                --wp--preset--color--vivid-green-cyan: #00d084;
+                --wp--preset--color--pale-cyan-blue: #8ed1fc;
+                --wp--preset--color--vivid-cyan-blue: #0693e3;
+                --wp--preset--color--vivid-purple: #9b51e0;
+                --wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);
+                --wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);
+                --wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);
+                --wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);
+                --wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);
+                --wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 100%);
+                --wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);
+                --wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);
+                --wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);
+                --wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);
+                --wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);
+                --wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);
+                --wp--preset--font-size--small: 13px;
+                --wp--preset--font-size--medium: 20px;
+                --wp--preset--font-size--large: 36px;
+                --wp--preset--font-size--x-large: 42px;
+                --wp--preset--spacing--20: 0.44rem;
+                --wp--preset--spacing--30: 0.67rem;
+                --wp--preset--spacing--40: 1rem;
+                --wp--preset--spacing--50: 1.5rem;
+                --wp--preset--spacing--60: 2.25rem;
+                --wp--preset--spacing--70: 3.38rem;
+                --wp--preset--spacing--80: 5.06rem;
+                --wp--preset--shadow--natural: 6px 6px 9px rgba(0,0,0,0.2);
+                --wp--preset--shadow--deep: 12px 12px 50px rgba(0,0,0,0.4);
+                --wp--preset--shadow--sharp: 6px 6px 0px rgba(0,0,0,0.2);
+                --wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255,255,255),6px 6px rgb(0,0,0);
+                --wp--preset--shadow--crisp: 6px 6px 0px rgb(0,0,0)
+            }
+
+            :where(.is-layout-flex) {
+                gap: 0.5em
+            }
+
+            :where(.is-layout-grid) {
+                gap: 0.5em
+            }
+
+            body .is-layout-flex {
+                display: flex
+            }
+
+            .is-layout-flex {
+                flex-wrap: wrap;
+                align-items: center
+            }
+
+            .is-layout-flex >:is(*,div) {
+                margin: 0
+            }
+
+            body .is-layout-grid {
+                display: grid
+            }
+
+            .is-layout-grid >:is(*,div) {
+                margin: 0
+            }
+
+            :where(.wp-block-columns.is-layout-flex) {
+                gap: 2em
+            }
+
+            :where(.wp-block-columns.is-layout-grid) {
+                gap: 2em
+            }
+
+            :where(.wp-block-post-template.is-layout-flex) {
+                gap: 1.25em
+            }
+
+            :where(.wp-block-post-template.is-layout-grid) {
+                gap: 1.25em
+            }
+
+            .has-black-color {
+                color: var(--wp--preset--color--black) !important
+            }
+
+            .has-cyan-bluish-gray-color {
+                color: var(--wp--preset--color--cyan-bluish-gray) !important
+            }
+
+            .has-white-color {
+                color: var(--wp--preset--color--white) !important
+            }
+
+            .has-pale-pink-color {
+                color: var(--wp--preset--color--pale-pink) !important
+            }
+
+            .has-vivid-red-color {
+                color: var(--wp--preset--color--vivid-red) !important
+            }
+
+            .has-luminous-vivid-orange-color {
+                color: var(--wp--preset--color--luminous-vivid-orange) !important
+            }
+
+            .has-luminous-vivid-amber-color {
+                color: var(--wp--preset--color--luminous-vivid-amber) !important
+            }
+
+            .has-light-green-cyan-color {
+                color: var(--wp--preset--color--light-green-cyan) !important
+            }
+
+            .has-vivid-green-cyan-color {
+                color: var(--wp--preset--color--vivid-green-cyan) !important
+            }
+
+            .has-pale-cyan-blue-color {
+                color: var(--wp--preset--color--pale-cyan-blue) !important
+            }
+
+            .has-vivid-cyan-blue-color {
+                color: var(--wp--preset--color--vivid-cyan-blue) !important
+            }
+
+            .has-vivid-purple-color {
+                color: var(--wp--preset--color--vivid-purple) !important
+            }
+
+            .has-black-background-color {
+                background-color: var(--wp--preset--color--black) !important
+            }
+
+            .has-cyan-bluish-gray-background-color {
+                background-color: var(--wp--preset--color--cyan-bluish-gray) !important
+            }
+
+            .has-white-background-color {
+                background-color: var(--wp--preset--color--white) !important
+            }
+
+            .has-pale-pink-background-color {
+                background-color: var(--wp--preset--color--pale-pink) !important
+            }
+
+            .has-vivid-red-background-color {
+                background-color: var(--wp--preset--color--vivid-red) !important
+            }
+
+            .has-luminous-vivid-orange-background-color {
+                background-color: var(--wp--preset--color--luminous-vivid-orange) !important
+            }
+
+            .has-luminous-vivid-amber-background-color {
+                background-color: var(--wp--preset--color--luminous-vivid-amber) !important
+            }
+
+            .has-light-green-cyan-background-color {
+                background-color: var(--wp--preset--color--light-green-cyan) !important
+            }
+
+            .has-vivid-green-cyan-background-color {
+                background-color: var(--wp--preset--color--vivid-green-cyan) !important
+            }
+
+            .has-pale-cyan-blue-background-color {
+                background-color: var(--wp--preset--color--pale-cyan-blue) !important
+            }
+
+            .has-vivid-cyan-blue-background-color {
+                background-color: var(--wp--preset--color--vivid-cyan-blue) !important
+            }
+
+            .has-vivid-purple-background-color {
+                background-color: var(--wp--preset--color--vivid-purple) !important
+            }
+
+            .has-black-border-color {
+                border-color: var(--wp--preset--color--black) !important
+            }
+
+            .has-cyan-bluish-gray-border-color {
+                border-color: var(--wp--preset--color--cyan-bluish-gray) !important
+            }
+
+            .has-white-border-color {
+                border-color: var(--wp--preset--color--white) !important
+            }
+
+            .has-pale-pink-border-color {
+                border-color: var(--wp--preset--color--pale-pink) !important
+            }
+
+            .has-vivid-red-border-color {
+                border-color: var(--wp--preset--color--vivid-red) !important
+            }
+
+            .has-luminous-vivid-orange-border-color {
+                border-color: var(--wp--preset--color--luminous-vivid-orange) !important
+            }
+
+            .has-luminous-vivid-amber-border-color {
+                border-color: var(--wp--preset--color--luminous-vivid-amber) !important
+            }
+
+            .has-light-green-cyan-border-color {
+                border-color: var(--wp--preset--color--light-green-cyan) !important
+            }
+
+            .has-vivid-green-cyan-border-color {
+                border-color: var(--wp--preset--color--vivid-green-cyan) !important
+            }
+
+            .has-pale-cyan-blue-border-color {
+                border-color: var(--wp--preset--color--pale-cyan-blue) !important
+            }
+
+            .has-vivid-cyan-blue-border-color {
+                border-color: var(--wp--preset--color--vivid-cyan-blue) !important
+            }
+
+            .has-vivid-purple-border-color {
+                border-color: var(--wp--preset--color--vivid-purple) !important
+            }
+
+            .has-vivid-cyan-blue-to-vivid-purple-gradient-background {
+                background: var(--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple) !important
+            }
+
+            .has-light-green-cyan-to-vivid-green-cyan-gradient-background {
+                background: var(--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan) !important
+            }
+
+            .has-luminous-vivid-amber-to-luminous-vivid-orange-gradient-background {
+                background: var(--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange) !important
+            }
+
+            .has-luminous-vivid-orange-to-vivid-red-gradient-background {
+                background: var(--wp--preset--gradient--luminous-vivid-orange-to-vivid-red) !important
+            }
+
+            .has-very-light-gray-to-cyan-bluish-gray-gradient-background {
+                background: var(--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray) !important
+            }
+
+            .has-cool-to-warm-spectrum-gradient-background {
+                background: var(--wp--preset--gradient--cool-to-warm-spectrum) !important
+            }
+
+            .has-blush-light-purple-gradient-background {
+                background: var(--wp--preset--gradient--blush-light-purple) !important
+            }
+
+            .has-blush-bordeaux-gradient-background {
+                background: var(--wp--preset--gradient--blush-bordeaux) !important
+            }
+
+            .has-luminous-dusk-gradient-background {
+                background: var(--wp--preset--gradient--luminous-dusk) !important
+            }
+
+            .has-pale-ocean-gradient-background {
+                background: var(--wp--preset--gradient--pale-ocean) !important
+            }
+
+            .has-electric-grass-gradient-background {
+                background: var(--wp--preset--gradient--electric-grass) !important
+            }
+
+            .has-midnight-gradient-background {
+                background: var(--wp--preset--gradient--midnight) !important
+            }
+
+            .has-small-font-size {
+                font-size: var(--wp--preset--font-size--small) !important
+            }
+
+            .has-medium-font-size {
+                font-size: var(--wp--preset--font-size--medium) !important
+            }
+
+            .has-large-font-size {
+                font-size: var(--wp--preset--font-size--large) !important
+            }
+
+            .has-x-large-font-size {
+                font-size: var(--wp--preset--font-size--x-large) !important
+            }
+        </style>
+    </head>
+    <body class="blog wp-embed-responsive wp-theme-fmovie">
+        <div class="wrapper ttttttttttttt">
+            <header id="masthead" class="blog">
+                <div class="container">
+                    <div class="wrapper justify-content-between align-items-center">
+                        <div class="start">
+                            <div id="menu-toggler">
+                                <i class="bi bi-list-nested"></i>
+                            </div>
+                            <div id="menu">
+                                <ul>
+                                    <li>
+                                        <a href="https://moviespro.watch/" rel="home">Home</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://moviespro.watch/#" id="genere">Genre</a>
+                                        <ul class="genre">
+                                            <li class="cat-item cat-item-8">
+                                                <a href="https://moviespro.watch/category/action/">Action</a>
+                                            </li>
+                                            <li class="cat-item cat-item-6">
+                                                <a href="https://moviespro.watch/category/adventure/">Adventure</a>
+                                            </li>
+                                            <li class="cat-item cat-item-9">
+                                                <a href="https://moviespro.watch/category/animation/">Animation</a>
+                                            </li>
+                                            <li class="cat-item cat-item-11">
+                                                <a href="https://moviespro.watch/category/comedy/">Comedy</a>
+                                            </li>
+                                            <li class="cat-item cat-item-15">
+                                                <a href="https://moviespro.watch/category/crime/">Crime</a>
+                                            </li>
+                                            <li class="cat-item cat-item-2402">
+                                                <a href="https://moviespro.watch/category/documentary/">Documentary</a>
+                                            </li>
+                                            <li class="cat-item cat-item-13">
+                                                <a href="https://moviespro.watch/category/drama/">Drama</a>
+                                            </li>
+                                            <li class="cat-item cat-item-7">
+                                                <a href="https://moviespro.watch/category/family/">Family</a>
+                                            </li>
+                                            <li class="cat-item cat-item-12">
+                                                <a href="https://moviespro.watch/category/fantasy/">Fantasy</a>
+                                            </li>
+                                            <li class="cat-item cat-item-675">
+                                                <a href="https://moviespro.watch/category/history/">History</a>
+                                            </li>
+                                            <li class="cat-item cat-item-16">
+                                                <a href="https://moviespro.watch/category/horror/">Horror</a>
+                                            </li>
+                                            <li class="cat-item cat-item-18514">
+                                                <a href="https://moviespro.watch/category/kids/">Kids</a>
+                                            </li>
+                                            <li class="cat-item cat-item-926">
+                                                <a href="https://moviespro.watch/category/music/">Music</a>
+                                            </li>
+                                            <li class="cat-item cat-item-18">
+                                                <a href="https://moviespro.watch/category/mystery/">Mystery</a>
+                                            </li>
+                                            <li class="cat-item cat-item-19957">
+                                                <a href="https://moviespro.watch/category/news/">News</a>
+                                            </li>
+                                            <li class="cat-item cat-item-15726">
+                                                <a href="https://moviespro.watch/category/reality/">Reality</a>
+                                            </li>
+                                            <li class="cat-item cat-item-14">
+                                                <a href="https://moviespro.watch/category/romance/">Romance</a>
+                                            </li>
+                                            <li class="cat-item cat-item-10">
+                                                <a href="https://moviespro.watch/category/science-fiction/">Science Fiction</a>
+                                            </li>
+                                            <li class="cat-item cat-item-15727">
+                                                <a href="https://moviespro.watch/category/soap/">Soap</a>
+                                            </li>
+                                            <li class="cat-item cat-item-15728">
+                                                <a href="https://moviespro.watch/category/talk/">Talk</a>
+                                            </li>
+                                            <li class="cat-item cat-item-17">
+                                                <a href="https://moviespro.watch/category/thriller/">Thriller</a>
+                                            </li>
+                                            <li class="cat-item cat-item-2212">
+                                                <a href="https://moviespro.watch/category/tv-movie/">TV Movie</a>
+                                            </li>
+                                            <li class="cat-item cat-item-347">
+                                                <a href="https://moviespro.watch/category/war/">War</a>
+                                            </li>
+                                            <li class="cat-item cat-item-15725">
+                                                <a href="https://moviespro.watch/category/war-politics/">War &amp;Politics</a>
+                                            </li>
+                                            <li class="cat-item cat-item-346">
+                                                <a href="https://moviespro.watch/category/western/">Western</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="https://moviespro.watch/#" id="paese">Country</a>
+                                        <ul class="country">
+                                            <li class="tax-item tax-item-13126">
+                                                <a href="https://moviespro.watch/country/vietnam/" title="Vietnam">Vietnam</a>
+                                            </li>
+                                            <li class="tax-item tax-item-263">
+                                                <a href="https://moviespro.watch/country/usa/" title="USA">USA</a>
+                                            </li>
+                                            <li class="tax-item tax-item-6965">
+                                                <a href="https://moviespro.watch/country/uruguay/" title="Uruguay">Uruguay</a>
+                                            </li>
+                                            <li class="tax-item tax-item-1379">
+                                                <a href="https://moviespro.watch/country/united-arab-emirates/" title="United Arab Emirates">United Arab Emirates</a>
+                                            </li>
+                                            <li class="tax-item tax-item-7554">
+                                                <a href="https://moviespro.watch/country/ukraine/" title="Ukraine">Ukraine</a>
+                                            </li>
+                                            <li class="tax-item tax-item-256">
+                                                <a href="https://moviespro.watch/country/uk/" title="UK">UK</a>
+                                            </li>
+                                            <li class="tax-item tax-item-7824">
+                                                <a href="https://moviespro.watch/country/turkey/" title="Turkey">Turkey</a>
+                                            </li>
+                                            <li class="tax-item tax-item-2637">
+                                                <a href="https://moviespro.watch/country/thailand/" title="Thailand">Thailand</a>
+                                            </li>
+                                            <li class="tax-item tax-item-10975">
+                                                <a href="https://moviespro.watch/country/taiwan/" title="Taiwan">Taiwan</a>
+                                            </li>
+                                            <li class="tax-item tax-item-9116">
+                                                <a href="https://moviespro.watch/country/switzerland/" title="Switzerland">Switzerland</a>
+                                            </li>
+                                            <li class="tax-item tax-item-1764">
+                                                <a href="https://moviespro.watch/country/sweden/" title="Sweden">Sweden</a>
+                                            </li>
+                                            <li class="tax-item tax-item-23865">
+                                                <a href="https://moviespro.watch/country/st-kitts-and-nevis/" title="St. Kitts and Nevis">St. Kitts and Nevis</a>
+                                            </li>
+                                            <li class="tax-item tax-item-328">
+                                                <a href="https://moviespro.watch/country/spain/" title="Spain">Spain</a>
+                                            </li>
+                                            <li class="tax-item tax-item-21898">
+                                                <a href="https://moviespro.watch/country/soviet-union/" title="Soviet Union">Soviet Union</a>
+                                            </li>
+                                            <li class="tax-item tax-item-1353">
+                                                <a href="https://moviespro.watch/country/south-korea/" title="South Korea">South Korea</a>
+                                            </li>
+                                            <li class="tax-item tax-item-2874">
+                                                <a href="https://moviespro.watch/country/south-africa/" title="South Africa">South Africa</a>
+                                            </li>
+                                            <li class="tax-item tax-item-29364">
+                                                <a href="https://moviespro.watch/country/slovenia/" title="Slovenia">Slovenia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-9669">
+                                                <a href="https://moviespro.watch/country/slovakia/" title="Slovakia">Slovakia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-2752">
+                                                <a href="https://moviespro.watch/country/singapore/" title="Singapore">Singapore</a>
+                                            </li>
+                                            <li class="tax-item tax-item-324">
+                                                <a href="https://moviespro.watch/country/serbia/" title="Serbia">Serbia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-9729">
+                                                <a href="https://moviespro.watch/country/senegal/" title="Senegal">Senegal</a>
+                                            </li>
+                                            <li class="tax-item tax-item-16576">
+                                                <a href="https://moviespro.watch/country/saudi-arabia/" title="Saudi Arabia">Saudi Arabia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-2497">
+                                                <a href="https://moviespro.watch/country/russia/" title="Russia">Russia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-12724">
+                                                <a href="https://moviespro.watch/country/romania/" title="Romania">Romania</a>
+                                            </li>
+                                            <li class="tax-item tax-item-7741">
+                                                <a href="https://moviespro.watch/country/puerto-rico/" title="Puerto Rico">Puerto Rico</a>
+                                            </li>
+                                            <li class="tax-item tax-item-13787">
+                                                <a href="https://moviespro.watch/country/portugal/" title="Portugal">Portugal</a>
+                                            </li>
+                                            <li class="tax-item tax-item-7707">
+                                                <a href="https://moviespro.watch/country/poland/" title="Poland">Poland</a>
+                                            </li>
+                                            <li class="tax-item tax-item-11697">
+                                                <a href="https://moviespro.watch/country/philippines/" title="Philippines">Philippines</a>
+                                            </li>
+                                            <li class="tax-item tax-item-12754">
+                                                <a href="https://moviespro.watch/country/peru/" title="Peru">Peru</a>
+                                            </li>
+                                            <li class="tax-item tax-item-18239">
+                                                <a href="https://moviespro.watch/country/palestinian-territory/" title="Palestinian Territory">Palestinian Territory</a>
+                                            </li>
+                                            <li class="tax-item tax-item-4795">
+                                                <a href="https://moviespro.watch/country/norway/" title="Norway">Norway</a>
+                                            </li>
+                                            <li class="tax-item tax-item-15195">
+                                                <a href="https://moviespro.watch/country/nigeria/" title="Nigeria">Nigeria</a>
+                                            </li>
+                                            <li class="tax-item tax-item-1746">
+                                                <a href="https://moviespro.watch/country/new-zealand/" title="New Zealand">New Zealand</a>
+                                            </li>
+                                            <li class="tax-item tax-item-1394">
+                                                <a href="https://moviespro.watch/country/netherlands/" title="Netherlands">Netherlands</a>
+                                            </li>
+                                            <li class="tax-item tax-item-12681">
+                                                <a href="https://moviespro.watch/country/morocco/" title="Morocco">Morocco</a>
+                                            </li>
+                                            <li class="tax-item tax-item-9501">
+                                                <a href="https://moviespro.watch/country/mongolia/" title="Mongolia">Mongolia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-32664">
+                                                <a href="https://moviespro.watch/country/moldova/" title="Moldova">Moldova</a>
+                                            </li>
+                                            <li class="tax-item tax-item-642">
+                                                <a href="https://moviespro.watch/country/mexico/" title="Mexico">Mexico</a>
+                                            </li>
+                                            <li class="tax-item tax-item-3061">
+                                                <a href="https://moviespro.watch/country/malta/" title="Malta">Malta</a>
+                                            </li>
+                                            <li class="tax-item tax-item-8775">
+                                                <a href="https://moviespro.watch/country/malaysia/" title="Malaysia">Malaysia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-8656">
+                                                <a href="https://moviespro.watch/country/malawi/" title="Malawi">Malawi</a>
+                                            </li>
+                                            <li class="tax-item tax-item-10410">
+                                                <a href="https://moviespro.watch/country/luxembourg/" title="Luxembourg">Luxembourg</a>
+                                            </li>
+                                            <li class="tax-item tax-item-17635">
+                                                <a href="https://moviespro.watch/country/lithuania/" title="Lithuania">Lithuania</a>
+                                            </li>
+                                            <li class="tax-item tax-item-23546">
+                                                <a href="https://moviespro.watch/country/latvia/" title="Latvia">Latvia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-12705">
+                                                <a href="https://moviespro.watch/country/kenya/" title="Kenya">Kenya</a>
+                                            </li>
+                                            <li class="tax-item tax-item-13706">
+                                                <a href="https://moviespro.watch/country/kazakhstan/" title="Kazakhstan">Kazakhstan</a>
+                                            </li>
+                                            <li class="tax-item tax-item-21213">
+                                                <a href="https://moviespro.watch/country/jordan/" title="Jordan">Jordan</a>
+                                            </li>
+                                            <li class="tax-item tax-item-643">
+                                                <a href="https://moviespro.watch/country/japan/" title="Japan">Japan</a>
+                                            </li>
+                                            <li class="tax-item tax-item-5059">
+                                                <a href="https://moviespro.watch/country/italy/" title="Italy">Italy</a>
+                                            </li>
+                                            <li class="tax-item tax-item-9019">
+                                                <a href="https://moviespro.watch/country/israel/" title="Israel">Israel</a>
+                                            </li>
+                                            <li class="tax-item tax-item-900">
+                                                <a href="https://moviespro.watch/country/ireland/" title="Ireland">Ireland</a>
+                                            </li>
+                                            <li class="tax-item tax-item-28501">
+                                                <a href="https://moviespro.watch/country/iraq/" title="Iraq">Iraq</a>
+                                            </li>
+                                            <li class="tax-item tax-item-24730">
+                                                <a href="https://moviespro.watch/country/iran/" title="Iran">Iran</a>
+                                            </li>
+                                            <li class="tax-item tax-item-2726">
+                                                <a href="https://moviespro.watch/country/indonesia/" title="Indonesia">Indonesia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-924">
+                                                <a href="https://moviespro.watch/country/india/" title="India">India</a>
+                                            </li>
+                                            <li class="tax-item tax-item-4519">
+                                                <a href="https://moviespro.watch/country/iceland/" title="Iceland">Iceland</a>
+                                            </li>
+                                            <li class="tax-item tax-item-2867">
+                                                <a href="https://moviespro.watch/country/hungary/" title="Hungary">Hungary</a>
+                                            </li>
+                                            <li class="tax-item tax-item-1773">
+                                                <a href="https://moviespro.watch/country/hong-kong/" title="Hong Kong">Hong Kong</a>
+                                            </li>
+                                            <li class="tax-item tax-item-35530">
+                                                <a href="https://moviespro.watch/country/haiti/" title="Haiti">Haiti</a>
+                                            </li>
+                                            <li class="tax-item tax-item-9007">
+                                                <a href="https://moviespro.watch/country/guatemala/" title="Guatemala">Guatemala</a>
+                                            </li>
+                                            <li class="tax-item tax-item-5172">
+                                                <a href="https://moviespro.watch/country/greece/" title="Greece">Greece</a>
+                                            </li>
+                                            <li class="tax-item tax-item-17496">
+                                                <a href="https://moviespro.watch/country/ghana/" title="Ghana">Ghana</a>
+                                            </li>
+                                            <li class="tax-item tax-item-1124">
+                                                <a href="https://moviespro.watch/country/germany/" title="Germany">Germany</a>
+                                            </li>
+                                            <li class="tax-item tax-item-10492">
+                                                <a href="https://moviespro.watch/country/georgia/" title="Georgia">Georgia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-275">
+                                                <a href="https://moviespro.watch/country/france/" title="France">France</a>
+                                            </li>
+                                            <li class="tax-item tax-item-8303">
+                                                <a href="https://moviespro.watch/country/finland/" title="Finland">Finland</a>
+                                            </li>
+                                            <li class="tax-item tax-item-32413">
+                                                <a href="https://moviespro.watch/country/fiji/" title="Fiji">Fiji</a>
+                                            </li>
+                                            <li class="tax-item tax-item-12252">
+                                                <a href="https://moviespro.watch/country/estonia/" title="Estonia">Estonia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-11888">
+                                                <a href="https://moviespro.watch/country/egypt/" title="Egypt">Egypt</a>
+                                            </li>
+                                            <li class="tax-item tax-item-18124">
+                                                <a href="https://moviespro.watch/country/ecuador/" title="Ecuador">Ecuador</a>
+                                            </li>
+                                            <li class="tax-item tax-item-6090">
+                                                <a href="https://moviespro.watch/country/dominican-republic/" title="Dominican Republic">Dominican Republic</a>
+                                            </li>
+                                            <li class="tax-item tax-item-6759">
+                                                <a href="https://moviespro.watch/country/denmark/" title="Denmark">Denmark</a>
+                                            </li>
+                                            <li class="tax-item tax-item-3317">
+                                                <a href="https://moviespro.watch/country/czech-republic/" title="Czech Republic">Czech Republic</a>
+                                            </li>
+                                            <li class="tax-item tax-item-10696">
+                                                <a href="https://moviespro.watch/country/cyprus/" title="Cyprus">Cyprus</a>
+                                            </li>
+                                            <li class="tax-item tax-item-26451">
+                                                <a href="https://moviespro.watch/country/croatia/" title="Croatia">Croatia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-5807">
+                                                <a href="https://moviespro.watch/country/colombia/" title="Colombia">Colombia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-286">
+                                                <a href="https://moviespro.watch/country/china/" title="China">China</a>
+                                            </li>
+                                            <li class="tax-item tax-item-4014">
+                                                <a href="https://moviespro.watch/country/chile/" title="Chile">Chile</a>
+                                            </li>
+                                            <li class="tax-item tax-item-607">
+                                                <a href="https://moviespro.watch/country/canada/" title="Canada">Canada</a>
+                                            </li>
+                                            <li class="tax-item tax-item-7451">
+                                                <a href="https://moviespro.watch/country/cambodia/" title="Cambodia">Cambodia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-313">
+                                                <a href="https://moviespro.watch/country/bulgaria/" title="Bulgaria">Bulgaria</a>
+                                            </li>
+                                            <li class="tax-item tax-item-890">
+                                                <a href="https://moviespro.watch/country/brazil/" title="Brazil">Brazil</a>
+                                            </li>
+                                            <li class="tax-item tax-item-7980">
+                                                <a href="https://moviespro.watch/country/bosnia-and-herzegovina/" title="Bosnia and Herzegovina">Bosnia and Herzegovina</a>
+                                            </li>
+                                            <li class="tax-item tax-item-2900">
+                                                <a href="https://moviespro.watch/country/belgium/" title="Belgium">Belgium</a>
+                                            </li>
+                                            <li class="tax-item tax-item-11737">
+                                                <a href="https://moviespro.watch/country/belarus/" title="Belarus">Belarus</a>
+                                            </li>
+                                            <li class="tax-item tax-item-14432">
+                                                <a href="https://moviespro.watch/country/bangladesh/" title="Bangladesh">Bangladesh</a>
+                                            </li>
+                                            <li class="tax-item tax-item-10603">
+                                                <a href="https://moviespro.watch/country/bahamas/" title="Bahamas">Bahamas</a>
+                                            </li>
+                                            <li class="tax-item tax-item-32011">
+                                                <a href="https://moviespro.watch/country/azerbaijan/" title="Azerbaijan">Azerbaijan</a>
+                                            </li>
+                                            <li class="tax-item tax-item-4294">
+                                                <a href="https://moviespro.watch/country/austria/" title="Austria">Austria</a>
+                                            </li>
+                                            <li class="tax-item tax-item-1795">
+                                                <a href="https://moviespro.watch/country/australia/" title="Australia">Australia</a>
+                                            </li>
+                                            <li class="tax-item tax-item-3206">
+                                                <a href="https://moviespro.watch/country/argentina/" title="Argentina">Argentina</a>
+                                            </li>
+                                            <li class="tax-item tax-item-17114">
+                                                <a href="https://moviespro.watch/country/algeria/" title="Algeria">Algeria</a>
+                                            </li>
+                                            <li class="tax-item tax-item-11187">
+                                                <a href="https://moviespro.watch/country/albania/" title="Albania">Albania</a>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="https://moviespro.watch/category/movies/">MoviesUS</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://moviespro.watch/category/tv-series/">TV Series</a>
+                                    </li>
+                                    <li>
+                                        <a href="https://moviespro.watch/top-imdb">Top IMDb</a>
+                                    </li>
+                                </ul>
+                            </div>
+                            <p class="site-title">
+                                <a href="https://moviespro.watch/">MoviesUS</a>
+                            </p>
+                        </div>
+                        <div class="step">
+                            <div class="search-box">
+                                <button class="search-toggler">
+                                    <i class="bi bi-search"></i>
+                                </button>
+                                <div class="search-wrap">
+                                    <form id="search" class="d-flex align-items-center" action="https://moviespro.watch/" autocomplete="off">
+                                        <a class="filter-btn btn btn-sm" href="https://moviespro.watch/category/movies/">
+                                            <i class="bi bi-funnel"></i>
+                                            Filter
+                                        </a>
+                                        <input type="text" placeholder="Search..." name="s">
+                                        <button type="submit">
+                                            <i class="bi bi-search"></i>
+                                        </button>
+                                    </form>
+                                    <div class="suggestions"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="end"></div>
+                    </div>
+                </div>
+            </header>
+            <main>
+                <div class="swiper" id="featured">
+                    <div class="swiper-wrapper">
+                        <div class="item swiper-slide lazyload post-14093 post type-post status-publish" loading="lazy" style="background-image: url(data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAgA0JaQAA3AA/vv9UAA=)" data-src="//image.tmdb.org/t/p/original/iN41Ccw4DctL8npfmYg1j5Tr1eb.jpg">
+                            <div class="container">
+                                <div class="slide-wrapper">
+                                    <div class="info">
+                                        <div class="start">
+                                            <h2 class="name">Avatar: Fire and Ash</h2>
+                                            <div class="meta">
+                                                <div class="quality">HD</div>
+                                                <span class="rating">PG-13</span>
+                                                <span>
+                                                    <i class="bi bi-star-fill"></i>
+                                                    7.0
+                                                </span>
+                                                <span>2025</span>
+                                                <span>197 min</span>
+                                                <span class="genres">
+                                                    <a href="https://moviespro.watch/category/adventure/">Adventure</a>
+                                                    <a href="https://moviespro.watch/category/fantasy/">Fantasy</a>
+                                                </span>
+                                            </div>
+                                            <div class="desc end">In the wake of the devastating war against the RDA and the loss of their eldest son, Jake Sully and Neytiri face a new threat on Pandora: the Ash People, a violent and power-hungry Na'vi tribe led by the ruthless Varang. Jake's family must fight for their survival and the future of Pandora in a conflict that pushes them to their emotional and physical limits. </div>
+                                        </div>
+                                    </div>
+                                    <div class="actions">
+                                        <div class="start">
+                                            <a href="https://moviespro.watch/avatar-fire-and-ash-2/" class="watchnow btn btn-lg btn-primary">
+                                                <i class="bi bi-play-circle-fill"></i>
+                                                Watch Now
+                                            </a>
+                                            <a href="https://moviespro.watch/#" class="add2list bookmark inactive" data-bookmark="Favorite" id="14093">Favorite</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item swiper-slide lazyload post-13556 post type-post status-publish" loading="lazy" style="background-image: url(data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAgA0JaQAA3AA/vv9UAA=)" data-src="//image.tmdb.org/t/p/original/5h2EsPKNDdB3MAtOk9MB9Ycg9Rz.jpg">
+                            <div class="container">
+                                <div class="slide-wrapper">
+                                    <div class="info">
+                                        <div class="start">
+                                            <h2 class="name">Zootopia 2</h2>
+                                            <div class="meta">
+                                                <div class="quality">HD</div>
+                                                <span class="rating">PG</span>
+                                                <span>
+                                                    <i class="bi bi-star-fill"></i>
+                                                    7.5
+                                                </span>
+                                                <span>2025</span>
+                                                <span>107 min</span>
+                                                <span class="genres">
+                                                    <a href="https://moviespro.watch/category/adventure/">Adventure</a>
+                                                    <a href="https://moviespro.watch/category/animation/">Animation</a>
+                                                </span>
+                                            </div>
+                                            <div class="desc end">After cracking the biggest case in Zootopia's history, rookie cops Judy Hopps and Nick Wilde find themselves on the twisting trail of a great mystery when Gary De &rsquo;Snake arrives and turns the animal metropolis upside down. To crack the case, Judy and Nick must go undercover to unexpected new parts of town, where their growing partnership is tested like never before. </div>
+                                        </div>
+                                    </div>
+                                    <div class="actions">
+                                        <div class="start">
+                                            <a href="https://moviespro.watch/zootopia-2/" class="watchnow btn btn-lg btn-primary">
+                                                <i class="bi bi-play-circle-fill"></i>
+                                                Watch Now
+                                            </a>
+                                            <a href="https://moviespro.watch/#" class="add2list bookmark inactive" data-bookmark="Favorite" id="13556">Favorite</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item swiper-slide lazyload post-13139 post type-post status-publish" loading="lazy" style="background-image: url(data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAgA0JaQAA3AA/vv9UAA=)" data-src="//image.tmdb.org/t/p/original/3JFsKuQkTh7ZtmPWKGDq2BoLtTI.jpg">
+                            <div class="container">
+                                <div class="slide-wrapper">
+                                    <div class="info">
+                                        <div class="start">
+                                            <h2 class="name">Bugonia</h2>
+                                            <div class="meta">
+                                                <div class="quality">HD</div>
+                                                <span class="rating">R</span>
+                                                <span>
+                                                    <i class="bi bi-star-fill"></i>
+                                                    7.8
+                                                </span>
+                                                <span>2025</span>
+                                                <span>119 min</span>
+                                                <span class="genres">
+                                                    <a href="https://moviespro.watch/category/crime/">Crime</a>
+                                                    <a href="https://moviespro.watch/category/science-fiction/">Science Fiction</a>
+                                                </span>
+                                            </div>
+                                            <div class="desc end">Two conspiracy obsessed young men kidnap the high-powered CEO of a major company, convinced that she is an alien intent on destroying planet Earth. </div>
+                                        </div>
+                                    </div>
+                                    <div class="actions">
+                                        <div class="start">
+                                            <a href="https://moviespro.watch/bugonia/" class="watchnow btn btn-lg btn-primary">
+                                                <i class="bi bi-play-circle-fill"></i>
+                                                Watch Now
+                                            </a>
+                                            <a href="https://moviespro.watch/#" class="add2list bookmark inactive" data-bookmark="Favorite" id="13139">Favorite</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item swiper-slide lazyload post-12425 post type-post status-publish" loading="lazy" style="background-image: url(data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAgA0JaQAA3AA/vv9UAA=)" data-src="//image.tmdb.org/t/p/original/np0dsehLDdbfyHFRtqCiL1GR0TQ.jpg">
+                            <div class="container">
+                                <div class="slide-wrapper">
+                                    <div class="info">
+                                        <div class="start">
+                                            <h2 class="name">TRON: Ares</h2>
+                                            <div class="meta">
+                                                <div class="quality">HD</div>
+                                                <span class="rating">PG-13</span>
+                                                <span>
+                                                    <i class="bi bi-star-fill"></i>
+                                                    10
+                                                </span>
+                                                <span>2025</span>
+                                                <span>119 min</span>
+                                                <span class="genres">
+                                                    <a href="https://moviespro.watch/category/action/">Action</a>
+                                                    <a href="https://moviespro.watch/category/adventure/">Adventure</a>
+                                                </span>
+                                            </div>
+                                            <div class="desc end">A highly sophisticated Program called Ares is sent from the digital world into the real world on a dangerous mission, marking humankind's first encounter with A.I. beings. </div>
+                                        </div>
+                                    </div>
+                                    <div class="actions">
+                                        <div class="start">
+                                            <a href="https://moviespro.watch/tron-ares/" class="watchnow btn btn-lg btn-primary">
+                                                <i class="bi bi-play-circle-fill"></i>
+                                                Watch Now
+                                            </a>
+                                            <a href="https://moviespro.watch/#" class="add2list bookmark inactive" data-bookmark="Favorite" id="12425">Favorite</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item swiper-slide lazyload post-10615 post type-post status-publish" loading="lazy" style="background-image: url(data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAgA0JaQAA3AA/vv9UAA=)" data-src="//image.tmdb.org/t/p/original/si68lkhkMfIospVeLEBtl7HWKDh.jpg">
+                            <div class="container">
+                                <div class="slide-wrapper">
+                                    <div class="info">
+                                        <div class="start">
+                                            <h2 class="name">One Battle After Another</h2>
+                                            <div class="meta">
+                                                <div class="quality">HD</div>
+                                                <span class="rating">R</span>
+                                                <span>
+                                                    <i class="bi bi-star-fill"></i>
+                                                    0
+                                                </span>
+                                                <span>2025</span>
+                                                <span>162 min</span>
+                                                <span class="genres">
+                                                    <a href="https://moviespro.watch/category/action/">Action</a>
+                                                    <a href="https://moviespro.watch/category/crime/">Crime</a>
+                                                </span>
+                                            </div>
+                                            <div class="desc end">When their evil nemesis resurfaces after 16 years, a band of ex-revolutionaries reunite to rescue the daughter of one of their own. </div>
+                                        </div>
+                                    </div>
+                                    <div class="actions">
+                                        <div class="start">
+                                            <a href="https://moviespro.watch/one-battle-after-another/" class="watchnow btn btn-lg btn-primary">
+                                                <i class="bi bi-play-circle-fill"></i>
+                                                Watch Now
+                                            </a>
+                                            <a href="https://moviespro.watch/#" class="add2list bookmark inactive" data-bookmark="Favorite" id="10615">Favorite</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="item swiper-slide lazyload post-9195 post type-post status-publish" loading="lazy" style="background-image: url(data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAgA0JaQAA3AA/vv9UAA=)" data-src="//image.tmdb.org/t/p/original/d0dRxEmbrYbkeJql4j2DDDYEyN.jpg">
+                            <div class="container">
+                                <div class="slide-wrapper">
+                                    <div class="info">
+                                        <div class="start">
+                                            <h2 class="name">ONE PIECE</h2>
+                                            <div class="meta">
+                                                <div class="quality">HD</div>
+                                                <span class="rating">TV-14</span>
+                                                <span>
+                                                    <i class="bi bi-star-fill"></i>
+                                                    8.2
+                                                </span>
+                                                <span>2023</span>
+                                                <span>n/a</span>
+                                                <span class="genres">
+                                                    <a href="https://moviespro.watch/category/action/">Action</a>
+                                                    <a href="https://moviespro.watch/category/science-fiction/">Science Fiction</a>
+                                                </span>
+                                            </div>
+                                            <div class="desc end">With his straw hat and ragtag crew, young pirate Monkey D. Luffy goes on an epic voyage for treasure. </div>
+                                        </div>
+                                    </div>
+                                    <div class="actions">
+                                        <div class="start">
+                                            <a href="https://moviespro.watch/one-piece/" class="watchnow btn btn-lg btn-primary">
+                                                <i class="bi bi-play-circle-fill"></i>
+                                                Watch Now
+                                            </a>
+                                            <a href="https://moviespro.watch/#" class="add2list bookmark inactive" data-bookmark="Favorite" id="9195">Favorite</a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="container">
+                        <div class="swiper-scrollbar"></div>
+                        <div class="slide-navi">
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-button-next"></div>
+                        </div>
+                    </div>
+                </div>
+                <section id="trending">
+                    <div class="container">
+                        <div class="head d-flex justify-content-center w-100 mb-4 pt-4">
+                            <h5>
+                                <i class="bi bi-fire"></i>
+                                Top MoviesUS <i class="bi bi-fire"></i>
+                            </h5>
+                        </div>
+                        <div class="body">
+                            <div class="swiper" id="trend">
+                                <div class="swiper-wrapper">
+                                    <div class="swiper-slide">
+                                        <a href="https://moviespro.watch/the-super-mario-galaxy-movie/" id="post-15428" class="lazyload post-15428 post type-post status-publish format-standard hentry" loading="lazy" style="background-image: url(data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAgA0JaQAA3AA/vv9UAA=)" data-src="//image.tmdb.org/t/p/original/kxQiIJ4gVcD3K6o14MJ72p5yRcE.jpg">
+                                            <div class="title">The Super Mario Galaxy Movie</div>
+                                            <div class="genre">
+                                                <span>Adventure</span>
+                                                <span>Animation</span>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="https://moviespro.watch/avatar-fire-and-ash-2/" id="post-14093" class="lazyload post-14093 post type-post status-publish format-standard hentry" loading="lazy" style="background-image: url(data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAgA0JaQAA3AA/vv9UAA=)" data-src="//image.tmdb.org/t/p/original/iN41Ccw4DctL8npfmYg1j5Tr1eb.jpg">
+                                            <div class="title">Avatar: Fire and Ash</div>
+                                            <div class="genre">
+                                                <span>Adventure</span>
+                                                <span>Fantasy</span>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="https://moviespro.watch/sisu-road-to-revenge/" id="post-13553" class="lazyload post-13553 post type-post status-publish format-standard hentry" loading="lazy" style="background-image: url(data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAgA0JaQAA3AA/vv9UAA=)" data-src="//image.tmdb.org/t/p/original/7SgljBnhPPoHxKoQL5ooIhrEgAS.jpg">
+                                            <div class="title">Sisu: Road to Revenge</div>
+                                            <div class="genre">
+                                                <span>Action</span>
+                                                <span>War</span>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="https://moviespro.watch/zootopia-2/" id="post-13556" class="lazyload post-13556 post type-post status-publish format-standard hentry" loading="lazy" style="background-image: url(data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAgA0JaQAA3AA/vv9UAA=)" data-src="//image.tmdb.org/t/p/original/5h2EsPKNDdB3MAtOk9MB9Ycg9Rz.jpg">
+                                            <div class="title">Zootopia 2</div>
+                                            <div class="genre">
+                                                <span>Adventure</span>
+                                                <span>Animation</span>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="swiper-slide">
+                                        <a href="https://moviespro.watch/now-you-see-me-now-you-dont/" id="post-13357" class="lazyload post-13357 post type-post status-publish format-standard hentry" loading="lazy" style="background-image: url(data:image/webp;base64,UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAgA0JaQAA3AA/vv9UAA=)" data-src="//image.tmdb.org/t/p/original/ufqytAlziHq5pljKByGJ8IKhtEZ.jpg">
+                                            <div class="title">Now You See Me: Now You Don &rsquo;t</div>
+                                            <div class="genre">
+                                                <span>Crime</span>
+                                                <span>Mystery</span>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="trending-navi">
+                                <div class="trending-button-next"></div>
+                                <div class="trending-button-prev"></div>
+                            </div>
+                        </div>
+                        <div class="foot">
+                            <div class="trending-pagination"></div>
+                        </div>
+                    </div>
+                </section>
+            </main>
+        </div>
+        <footer id="colophon" class="site-footer">
+            <div class="container">
+                <div class="head">
+                    <div class="start"></div>
+                    <div class="end">
+                        <div class="logo_txt">MoviesUS</div>
+                    </div>
+                </div>
+                <div class="body">
+                    <div class="end">
+                        <ul>
+                            <li>
+                                <a href="https://moviespro.watch/terms-and-conditions">
+                                    Terms and Conditions <i class="bi bi-arrow-right-square-fill"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://moviespro.watch/contact">
+                                    Contact <i class="bi bi-arrow-right-square-fill"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://moviespro.watch/sitemap_index.xml">
+                                    Sitemap <i class="bi bi-arrow-right-square-fill"></i>
+                                </a>
+                            </li>
+                            <li>
+                                <a href="https://moviespro.watch/faq">
+                                    FAQs <i class="bi bi-arrow-right-square-fill"></i>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="abs">
+                    <div>MoviesUS is top of free streaming website, where to watch movies online free without registration required. With a big database and great features, we're confident. MoviesUS is the best free movies online website in the space that you can't simply miss!</div>
+                    <div class="bottom-text">This site does not store any files on our server, we only linked to the media which is hosted on 3rd party services.</div>
+                    <div class="text-muted small">
+                        <p class="footer-copyright">MoviesUS &copy;2026. All Rights Reserved</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <script src="https://ghostplayer.store/wp-includes/js/jquery/jquery.min.js?ver=3.7.1" id="jquery-core-js"></script>
+        <script src="https://ghostplayer.store/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.4.1" id="jquery-migrate-js" defer></script>
+        <script src="https://cdn.jsdelivr.net/npm/lazyload@2.0.0-rc.2/lazyload.js?ver=2.0.0" id="lazyload-js" defer></script>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js?ver=4.5.3" id="bootstrap-js" defer></script>
+        <script src="https://cdn.jsdelivr.net/npm/tooltipster@4.2.8/dist/js/tooltipster.bundle.min.js?ver=4.2.8" id="tooltipster-js" defer></script>
+        <script src="https://cdn.jsdelivr.net/npm/swiper@5.4.4/js/swiper.min.js?ver=5.4.4" id="swiper-js" defer></script>
+        <script src="https://ghostplayer.store/wp-content/themes/fmovie/assets/js/script.js?ver=4.0.4" id="script-js" defer></script>
+        <script src="https://ghostplayer.store/wp-content/themes/fmovie/assets/js/min/suggestions.min.js?ver=4.0.4" id="suggestions-js" defer></script>
+        <script src="https://ghostplayer.store/wp-content/themes/fmovie/assets/js/favorites.js?ver=4.0.4" id="favorites-js" defer></script>
+        <script type="text/javascript">
+            !function(t, e) {
+                "object" == typeof exports && "undefined" != typeof module ? module.exports = e() : "function" == typeof define && define.amd ? define(e) : (t = "undefined" != typeof globalThis ? globalThis : t || self).LazyLoad = e()
+            }(this, function() {
+                "use strict";
+                function e() {
+                    return (e = Object.assign || function(t) {
+                        for (var e = 1; e < arguments.length; e++) {
+                            var n, a = arguments[e];
+                            for (n in a)
+                                Object.prototype.hasOwnProperty.call(a, n) && (t[n] = a[n])
+                        }
+                        return t
+                    }
+                    ).apply(this, arguments)
+                }
+                function i(t) {
+                    return e({}, it, t)
+                }
+                function o(t, e) {
+                    var n, a = "LazyLoad::Initialized", i = new t(e);
+                    try {
+                        n = new CustomEvent(a,{
+                            detail: {
+                                instance: i
+                            }
+                        })
+                    } catch (t) {
+                        (n = document.createEvent("CustomEvent")).initCustomEvent(a, !1, !1, {
+                            instance: i
+                        })
+                    }
+                    window.dispatchEvent(n)
+                }
+                function l(t, e) {
+                    return t.getAttribute(gt + e)
+                }
+                function c(t) {
+                    return l(t, bt)
+                }
+                function s(t, e) {
+                    return function(t, e, n) {
+                        e = gt + e;
+                        null !== n ? t.setAttribute(e, n) : t.removeAttribute(e)
+                    }(t, bt, e),
+                    0
+                }
+                function r(t) {
+                    return s(t, null)
+                }
+                function u(t) {
+                    return null === c(t)
+                }
+                function d(t) {
+                    return c(t) === vt
+                }
+                function f(t, e, n, a) {
+                    t && (void 0 === a ? void 0 === n ? t(e) : t(e, n) : t(e, n, a))
+                }
+                function _(t, e) {
+                    nt ? t.classList.add(e) : t.className += (t.className ? " " : "") + e
+                }
+                function v(t, e) {
+                    nt ? t.classList.remove(e) : t.className = t.className.replace(new RegExp("(^|\\s+)" + e + "(\\s+|$)"), " ").replace(/^\s+/, "").replace(/\s+$/, "")
+                }
+                function g(t) {
+                    return t.llTempImage
+                }
+                function b(t, e) {
+                    !e || (e = e._observer) && e.unobserve(t)
+                }
+                function p(t, e) {
+                    t && (t.loadingCount += e)
+                }
+                function h(t, e) {
+                    t && (t.toLoadCount = e)
+                }
+                function n(t) {
+                    for (var e, n = [], a = 0; e = t.children[a]; a += 1)
+                        "SOURCE" === e.tagName && n.push(e);
+                    return n
+                }
+                function m(t, e) {
+                    (t = t.parentNode) && "PICTURE" === t.tagName && n(t).forEach(e)
+                }
+                function a(t, e) {
+                    n(t).forEach(e)
+                }
+                function E(t) {
+                    return !!t[st]
+                }
+                function I(t) {
+                    return t[st]
+                }
+                function y(t) {
+                    return delete t[st]
+                }
+                function A(e, t) {
+                    var n;
+                    E(e) || (n = {},
+                    t.forEach(function(t) {
+                        n[t] = e.getAttribute(t)
+                    }),
+                    e[st] = n)
+                }
+                function k(a, t) {
+                    var i;
+                    E(a) && (i = I(a),
+                    t.forEach(function(t) {
+                        var e, n;
+                        e = a,
+                        (t = i[n = t]) ? e.setAttribute(n, t) : e.removeAttribute(n)
+                    }))
+                }
+                function L(t, e, n) {
+                    _(t, e.class_loading),
+                    s(t, ut),
+                    n && (p(n, 1),
+                    f(e.callback_loading, t, n))
+                }
+                function w(t, e, n) {
+                    n && t.setAttribute(e, n)
+                }
+                function x(t, e) {
+                    w(t, ct, l(t, e.data_sizes)),
+                    w(t, rt, l(t, e.data_srcset)),
+                    w(t, ot, l(t, e.data_src))
+                }
+                function O(t, e, n) {
+                    var a = l(t, e.data_bg_multi)
+                      , i = l(t, e.data_bg_multi_hidpi);
+                    (a = at && i ? i : a) && (t.style.backgroundImage = a,
+                    n = n,
+                    _(t = t, (e = e).class_applied),
+                    s(t, ft),
+                    n && (e.unobserve_completed && b(t, e),
+                    f(e.callback_applied, t, n)))
+                }
+                function N(t, e) {
+                    !e || 0 < e.loadingCount || 0 < e.toLoadCount || f(t.callback_finish, e)
+                }
+                function C(t, e, n) {
+                    t.addEventListener(e, n),
+                    t.llEvLisnrs[e] = n
+                }
+                function M(t) {
+                    return !!t.llEvLisnrs
+                }
+                function z(t) {
+                    if (M(t)) {
+                        var e, n, a = t.llEvLisnrs;
+                        for (e in a) {
+                            var i = a[e];
+                            n = e,
+                            i = i,
+                            t.removeEventListener(n, i)
+                        }
+                        delete t.llEvLisnrs
+                    }
+                }
+                function R(t, e, n) {
+                    var a;
+                    delete t.llTempImage,
+                    p(n, -1),
+                    (a = n) && --a.toLoadCount,
+                    v(t, e.class_loading),
+                    e.unobserve_completed && b(t, n)
+                }
+                function T(o, r, c) {
+                    var l = g(o) || o;
+                    M(l) || function(t, e, n) {
+                        M(t) || (t.llEvLisnrs = {});
+                        var a = "VIDEO" === t.tagName ? "loadeddata" : "load";
+                        C(t, a, e),
+                        C(t, "error", n)
+                    }(l, function(t) {
+                        var e, n, a, i;
+                        n = r,
+                        a = c,
+                        i = d(e = o),
+                        R(e, n, a),
+                        _(e, n.class_loaded),
+                        s(e, dt),
+                        f(n.callback_loaded, e, a),
+                        i || N(n, a),
+                        z(l)
+                    }, function(t) {
+                        var e, n, a, i;
+                        n = r,
+                        a = c,
+                        i = d(e = o),
+                        R(e, n, a),
+                        _(e, n.class_error),
+                        s(e, _t),
+                        f(n.callback_error, e, a),
+                        i || N(n, a),
+                        z(l)
+                    })
+                }
+                function G(t, e, n) {
+                    var a, i, o, r, c;
+                    t.llTempImage = document.createElement("IMG"),
+                    T(t, e, n),
+                    E(c = t) || (c[st] = {
+                        backgroundImage: c.style.backgroundImage
+                    }),
+                    o = n,
+                    r = l(a = t, (i = e).data_bg),
+                    c = l(a, i.data_bg_hidpi),
+                    (r = at && c ? c : r) && (a.style.backgroundImage = 'url("'.concat(r, '")'),
+                    g(a).setAttribute(ot, r),
+                    L(a, i, o)),
+                    O(t, e, n)
+                }
+                function D(t, e, n) {
+                    var a;
+                    T(t, e, n),
+                    a = e,
+                    e = n,
+                    (t = It[(n = t).tagName]) && (t(n, a),
+                    L(n, a, e))
+                }
+                function V(t, e, n) {
+                    var a;
+                    a = t,
+                    (-1 < yt.indexOf(a.tagName) ? D : G)(t, e, n)
+                }
+                function F(t, e, n) {
+                    var a;
+                    t.setAttribute("loading", "lazy"),
+                    T(t, e, n),
+                    a = e,
+                    (e = It[(n = t).tagName]) && e(n, a),
+                    s(t, vt)
+                }
+                function j(t) {
+                    t.removeAttribute(ot),
+                    t.removeAttribute(rt),
+                    t.removeAttribute(ct)
+                }
+                function P(t) {
+                    m(t, function(t) {
+                        k(t, Et)
+                    }),
+                    k(t, Et)
+                }
+                function S(t) {
+                    var e;
+                    (e = At[t.tagName]) ? e(t) : E(e = t) && (t = I(e),
+                    e.style.backgroundImage = t.backgroundImage)
+                }
+                function U(t, e) {
+                    var n;
+                    S(t),
+                    n = e,
+                    u(e = t) || d(e) || (v(e, n.class_entered),
+                    v(e, n.class_exited),
+                    v(e, n.class_applied),
+                    v(e, n.class_loading),
+                    v(e, n.class_loaded),
+                    v(e, n.class_error)),
+                    r(t),
+                    y(t)
+                }
+                function $(t, e, n, a) {
+                    var i;
+                    n.cancel_on_exit && (c(t) !== ut || "IMG" === t.tagName && (z(t),
+                    m(i = t, function(t) {
+                        j(t)
+                    }),
+                    j(i),
+                    P(t),
+                    v(t, n.class_loading),
+                    p(a, -1),
+                    r(t),
+                    f(n.callback_cancel, t, e, a)))
+                }
+                function q(t, e, n, a) {
+                    var i, o, r = (o = t,
+                    0 <= pt.indexOf(c(o)));
+                    s(t, "entered"),
+                    _(t, n.class_entered),
+                    v(t, n.class_exited),
+                    i = t,
+                    o = a,
+                    n.unobserve_entered && b(i, o),
+                    f(n.callback_enter, t, e, a),
+                    r || V(t, n, a)
+                }
+                function H(t) {
+                    return t.use_native && "loading"in HTMLImageElement.prototype
+                }
+                function B(t, i, o) {
+                    t.forEach(function(t) {
+                        return (a = t).isIntersecting || 0 < a.intersectionRatio ? q(t.target, t, i, o) : (e = t.target,
+                        n = t,
+                        a = i,
+                        t = o,
+                        void (u(e) || (_(e, a.class_exited),
+                        $(e, n, a, t),
+                        f(a.callback_exit, e, n, t))));
+                        var e, n, a
+                    })
+                }
+                function J(e, n) {
+                    var t;
+                    et && !H(e) && (n._observer = new IntersectionObserver(function(t) {
+                        B(t, e, n)
+                    }
+                    ,{
+                        root: (t = e).container === document ? null : t.container,
+                        rootMargin: t.thresholds || t.threshold + "px"
+                    }))
+                }
+                function K(t) {
+                    return Array.prototype.slice.call(t)
+                }
+                function Q(t) {
+                    return t.container.querySelectorAll(t.elements_selector)
+                }
+                function W(t) {
+                    return c(t) === _t
+                }
+                function X(t, e) {
+                    return e = t || Q(e),
+                    K(e).filter(u)
+                }
+                function Y(e, t) {
+                    var n;
+                    (n = Q(e),
+                    K(n).filter(W)).forEach(function(t) {
+                        v(t, e.class_error),
+                        r(t)
+                    }),
+                    t.update()
+                }
+                function t(t, e) {
+                    var n, a, t = i(t);
+                    this._settings = t,
+                    this.loadingCount = 0,
+                    J(t, this),
+                    n = t,
+                    a = this,
+                    Z && window.addEventListener("online", function() {
+                        Y(n, a)
+                    }),
+                    this.update(e)
+                }
+                var Z = "undefined" != typeof window
+                  , tt = Z && !("onscroll"in window) || "undefined" != typeof navigator && /(gle|ing|ro)bot|crawl|spider/i.test(navigator.userAgent)
+                  , et = Z && "IntersectionObserver"in window
+                  , nt = Z && "classList"in document.createElement("p")
+                  , at = Z && 1 < window.devicePixelRatio
+                  , it = {
+                    elements_selector: ".lazy",
+                    container: tt || Z ? document : null,
+                    threshold: 300,
+                    thresholds: null,
+                    data_src: "src",
+                    data_srcset: "srcset",
+                    data_sizes: "sizes",
+                    data_bg: "bg",
+                    data_bg_hidpi: "bg-hidpi",
+                    data_bg_multi: "bg-multi",
+                    data_bg_multi_hidpi: "bg-multi-hidpi",
+                    data_poster: "poster",
+                    class_applied: "applied",
+                    class_loading: "litespeed-loading",
+                    class_loaded: "litespeed-loaded",
+                    class_error: "error",
+                    class_entered: "entered",
+                    class_exited: "exited",
+                    unobserve_completed: !0,
+                    unobserve_entered: !1,
+                    cancel_on_exit: !0,
+                    callback_enter: null,
+                    callback_exit: null,
+                    callback_applied: null,
+                    callback_loading: null,
+                    callback_loaded: null,
+                    callback_error: null,
+                    callback_finish: null,
+                    callback_cancel: null,
+                    use_native: !1
+                }
+                  , ot = "src"
+                  , rt = "srcset"
+                  , ct = "sizes"
+                  , lt = "poster"
+                  , st = "llOriginalAttrs"
+                  , ut = "loading"
+                  , dt = "loaded"
+                  , ft = "applied"
+                  , _t = "error"
+                  , vt = "native"
+                  , gt = "data-"
+                  , bt = "ll-status"
+                  , pt = [ut, dt, ft, _t]
+                  , ht = [ot]
+                  , mt = [ot, lt]
+                  , Et = [ot, rt, ct]
+                  , It = {
+                    IMG: function(t, e) {
+                        m(t, function(t) {
+                            A(t, Et),
+                            x(t, e)
+                        }),
+                        A(t, Et),
+                        x(t, e)
+                    },
+                    IFRAME: function(t, e) {
+                        A(t, ht),
+                        w(t, ot, l(t, e.data_src))
+                    },
+                    VIDEO: function(t, e) {
+                        a(t, function(t) {
+                            A(t, ht),
+                            w(t, ot, l(t, e.data_src))
+                        }),
+                        A(t, mt),
+                        w(t, lt, l(t, e.data_poster)),
+                        w(t, ot, l(t, e.data_src)),
+                        t.load()
+                    }
+                }
+                  , yt = ["IMG", "IFRAME", "VIDEO"]
+                  , At = {
+                    IMG: P,
+                    IFRAME: function(t) {
+                        k(t, ht)
+                    },
+                    VIDEO: function(t) {
+                        a(t, function(t) {
+                            k(t, ht)
+                        }),
+                        k(t, mt),
+                        t.load()
+                    }
+                }
+                  , kt = ["IMG", "IFRAME", "VIDEO"];
+                return t.prototype = {
+                    update: function(t) {
+                        var e, n, a, i = this._settings, o = X(t, i);
+                        {
+                            if (h(this, o.length),
+                            !tt && et)
+                                return H(i) ? (e = i,
+                                n = this,
+                                o.forEach(function(t) {
+                                    -1 !== kt.indexOf(t.tagName) && F(t, e, n)
+                                }),
+                                void h(n, 0)) : (t = this._observer,
+                                i = o,
+                                t.disconnect(),
+                                a = t,
+                                void i.forEach(function(t) {
+                                    a.observe(t)
+                                }));
+                            this.loadAll(o)
+                        }
+                    },
+                    destroy: function() {
+                        this._observer && this._observer.disconnect(),
+                        Q(this._settings).forEach(function(t) {
+                            y(t)
+                        }),
+                        delete this._observer,
+                        delete this._settings,
+                        delete this.loadingCount,
+                        delete this.toLoadCount
+                    },
+                    loadAll: function(t) {
+                        var e = this
+                          , n = this._settings;
+                        X(t, n).forEach(function(t) {
+                            b(t, e),
+                            V(t, n, e)
+                        })
+                    },
+                    restoreAll: function() {
+                        var e = this._settings;
+                        Q(e).forEach(function(t) {
+                            U(t, e)
+                        })
+                    }
+                },
+                t.load = function(t, e) {
+                    e = i(e);
+                    V(t, e)
+                }
+                ,
+                t.resetStatus = function(t) {
+                    r(t)
+                }
+                ,
+                Z && function(t, e) {
+                    if (e)
+                        if (e.length)
+                            for (var n, a = 0; n = e[a]; a += 1)
+                                o(t, n);
+                        else
+                            o(t, e)
+                }(t, window.lazyLoadOptions),
+                t
+            });
+            !function(e, t) {
+                "use strict";
+                function a() {
+                    t.body.classList.add("litespeed_lazyloaded")
+                }
+                function n() {
+                    console.log("[LiteSpeed] Start Lazy Load Images"),
+                    d = new LazyLoad({
+                        elements_selector: "[data-lazyloaded]",
+                        callback_finish: a
+                    }),
+                    o = function() {
+                        d.update()
+                    }
+                    ,
+                    e.MutationObserver && new MutationObserver(o).observe(t.documentElement, {
+                        childList: !0,
+                        subtree: !0,
+                        attributes: !0
+                    })
+                }
+                var d, o;
+                e.addEventListener ? e.addEventListener("load", n, !1) : e.attachEvent("onload", n)
+            }(window, document);
+        </script>
+    </body>
+</html>
